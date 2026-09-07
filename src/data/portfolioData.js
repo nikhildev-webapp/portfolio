@@ -24,7 +24,7 @@ export const skills = [
 
 export const projects = [
   {
-    id:1,
+    id: 1,
     title: "Xora AI SaaS Page",
     description:
       "A polished SaaS landing experience built with React and Tailwind CSS, focused on conversion, clarity, and premium product storytelling.",
@@ -33,7 +33,7 @@ export const projects = [
     demo: "https://flourishing-banoffee-f56d35.netlify.app/",
   },
   {
-    id:2,
+    id: 2,
     title: "Travel Website",
     description:
       "A travel brand website designed to make discovery and booking feel effortless, immersive, and mobile-friendly.",
@@ -48,9 +48,9 @@ export const projects = [
       "An academic website experience that highlights programs, faculty, campus life, and admissions in a clean, modern interface.",
     tech: ["React", "CSS"],
     github: "https://github.com/nikhildev-webapp/-Edusity-College-Website",
-    demo: "https://github.com/nikhildev-webapp/-Edusity-College-Website",
+    demo: "https://magnificent-moonbeam-5dc963.netlify.app/",
   },
-{
+  {
     id: 4,
     title: "Candidate Review Dashboard",
     description:
@@ -59,8 +59,8 @@ export const projects = [
     github: "https://github.com/nikhildev-webapp/Canddate-Review-Dashboard",
     demo: "https://dapper-frangipane-825164.netlify.app/",
   },
-    {
-      id:5,
+  {
+    id: 5,
     title: "Dynamic Content Builder",
     description:
       "A flexible drag-and-drop content designer that lets users build custom pages from modular sections and interactive blocks.",
