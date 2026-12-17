@@ -48,7 +48,6 @@
 html { scroll-behavior: smooth; }
 body {
   margin: 0;
-  min-width: 320px;
   min-height: 100vh;
   background:
     radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 28%),
@@ -205,6 +204,10 @@ a,
   display: flex;
   align-items: center;
   gap: 0.5rem;
+}
+
+.mobile-nav {
+  display: none;
 }
 
 .mobile-menu-button {
@@ -673,7 +676,19 @@ a,
     display: flex;
     flex-direction: column;
     gap: 0.35rem;
-    padding: 0.5rem 0 0.2rem;
+    margin-top: 0.55rem;
+    padding: 0.55rem;
+    background: var(--surface-strong);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .mobile-nav .nav-link {
+    width: 100%;
+    text-align: left;
   }
 
   .title,
@@ -695,5 +710,10 @@ a,
 
   .stat-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding-top: 8rem;
   }
 }

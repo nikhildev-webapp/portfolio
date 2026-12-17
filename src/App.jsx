@@ -105,6 +105,8 @@ function App() {
                 type="button"
                 className="mobile-menu-button"
                 aria-label="Toggle navigation menu"
+                aria-expanded={menuOpen}
+                aria-controls="mobile-navigation"
                 onClick={() => setMenuOpen((prev) => !prev)}
               >
                 {menuOpen ? "✕" : "☰"}
@@ -113,7 +115,7 @@ function App() {
           </div>
 
           {menuOpen && (
-            <nav className="mobile-nav" aria-label="Mobile navigation">
+            <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
               {navItems.map((item) => (
                 <button
                   key={item.id}
